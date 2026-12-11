@@ -431,14 +431,14 @@ body {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 35px;
+  gap: 40px;
 }
 
 .staff__card {
   background: var(--white);
   flex: 1 1 250px;
-  max-width: 350px;
-  padding: 30px;
+  max-width: 600px;
+  padding: 40px;
   text-align: center;
   border-radius: 15px;
 }
@@ -446,7 +446,7 @@ body {
 .staff__circle {
   width: 100px;
   height: 100px;
-  margin: auto;
+  margin: left;
   border-radius: 50%;
   background: var(--accent);
   display: flex;
