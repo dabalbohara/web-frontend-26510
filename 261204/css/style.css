@@ -430,23 +430,25 @@ body {
 .staff__list {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
-  gap: 40px;
+  gap: 30px;
+  max-width: 1000px;
+  margin: auto;
 }
 
 .staff__card {
   background: var(--white);
-  flex: 1 1 250px;
-  max-width: 600px;
-  padding: 40px;
-  text-align: center;
+  flex: 1 1 340px;
+  padding: 25px 30px;
   border-radius: 15px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
 }
 
 .staff__circle {
-  width: 100px;
-  height: 100px;
-  margin: left;
+  width: 90px;
+  height: 90px;
+  flex-shrink: 0;
   border-radius: 50%;
   background: var(--accent);
   display: flex;
@@ -456,20 +458,30 @@ body {
 
 .staff__initial {
   color: var(--main);
-  font-size: 35px;
+  font-size: 32px;
   font-weight: bold;
+}
+
+.staff__info {
+  flex: 1;
+
 }
 
 .staff__name {
   color: var(--main);
+  margin: 0 0 8px;
+  font-size: 20px;
 }
 
 .staff__role {
   font-weight: bold;
+  margin: 0 0 8px;
+  font-size: 14px;
 }
 
-.access__table th {
-  width: 25%;
+.staff__text {
+  margin: 0;
+  font-size: 15px;
 }
 
 
